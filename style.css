@@ -1,0 +1,332 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #F0F0F0;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 90px;
+}
+
+.menu{
+    display: flex;
+    gap: 60px;
+}
+
+.menu ul{
+    display: flex;
+    gap: 60px;
+    font-size: 1.4em;
+    padding-top: 10px;
+    font-weight: 200;
+}
+
+.menu ul li{
+    list-style: none;
+}
+
+.menu #btnLogin{
+    padding: 5px 30px;
+    background-color: #204E51;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    font-size: 1.3em;
+}
+
+.menu #btnSignUp{
+    padding: 5px 30px;
+    background-color: transparent;
+    color: #204E51;
+    border-radius: 8px;
+    border: #204E51 solid 2px;
+    font-size: 1.3em;
+    margin-left: 38px;
+}
+
+/* section two */
+
+.hero{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0, 0, 0,0.5)), url(assets//image\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+    width: 100%;
+    height: 100vh;
+
+}
+
+.hero h1{
+    color: white;
+    font-size: 4em;
+    text-align: center;
+    padding-top: 140px;
+    padding-left: 12%;
+    padding-right: 12%;
+}
+.hero p{
+    color: grey;
+    text-align: center;
+    padding-left: 12%;
+    padding-top: 12px;
+    padding-right: 12%;
+}
+
+
+/* section three */
+.get-start{
+    display: flex;
+    margin: 90px 0;
+    justify-content: space-around;
+}
+
+.left-get{
+    width: 35%;
+    margin-top: 20px;
+}
+
+.left-get h1{
+    font-size: 3.5em;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.left-get button{
+    background-color: #204E51;
+    color: white;
+    padding: 8px 30px;
+    border-radius: 20px;
+    border:  none;
+    font-size: 1.8em;
+    margin-top: 30px;
+}
+
+.right-get img{
+    width: 500px;
+    margin-top: -20px;
+}
+
+.right-get{
+    position: relative;
+}
+
+.since{
+    background-color: white;
+    width: 200px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    font-size: 1.8em;
+    color: #204E51;
+    position: absolute;
+    bottom: 40px;
+    left: 30%;
+}
+
+
+/* section four */
+
+.our-Services{
+    text-align: center;
+    margin: 90px 0;
+}
+.our-Services h1{
+    color: #204E51;
+    font-size: 4em;
+}
+
+.box-ser{
+    background-color: #c3b1b1;
+    /* width: 300px; */
+    height: 200px;
+    text-align: center; 
+    align-content: center;
+    border-radius: 30px;
+}
+.box-ser i{
+    font-size: 3em;
+}
+.box-ser h1{
+    font-size: 1.6em;
+    margin-top: 20px;
+}
+
+.services{
+    display: grid;
+    grid-template-columns: 250px 250px 250px 250px;
+    /* grid-template-rows: 200px; */
+    justify-content: space-around;
+    margin-bottom: 90px;
+}
+
+
+/* section five */
+
+.testimonial{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card{
+    background-color: #204E51;
+    width: 800px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+#imgOne{
+    background-color: rgb(192, 181, 181);
+    width: 40px;
+    height: 40px;
+    padding: 5px;
+    border-radius: 50%;
+    margin-top: 10%;
+}
+#imgOne img{
+    margin-left: 10px;
+    margin-top: 10px;
+    width: 20px;
+}
+
+.star{
+    color: orange;
+}
+
+.header i{
+    display: none;
+}
+
+.our-Services h1{
+    text-shadow: 3px 4px 7px black;
+}
+
+.menu ul li:hover{
+    color: white;
+    background-color: #204E51;
+    padding: 3px 12px;
+    border-radius: 3px;
+}
+
+.box-ser:hover i{
+    transform: scale(1.4);
+}
+.since{
+    transition: all 1s ease-in-out;
+}
+
+.since:hover{
+    transform: scale(3) rotate(90deg);
+}
+
+.left-get{
+    animation: anim1 1s;
+}
+
+@keyframes anim1{
+    from{
+        transform: translateX(-900px);
+    }
+    to{
+        transform: translatex(0);
+    }
+}
+
+.right-get{
+    animation: anim2 1s;
+}
+
+.get-start{
+    overflow: hidden;
+}
+
+@keyframes anim2{
+    from{
+        transform: translateX(900px);
+    }
+    to{
+        transform: translateX(0);
+    }
+}
+
+
+@media(max-width: 390px){
+    .menu ul{
+        display: none;
+    }
+    .headerBtn{
+        display: none;
+    }
+    .header{
+        padding: 20px ;
+    }
+    .header i{
+        display: block;
+        font-size: 2em;
+        padding-top: 8px;
+    }
+
+    /* section two */
+    .hero h1{
+        font-size: 2.4em;
+        padding: 80px 20px 30px 20px;
+    }
+    .hero p{
+        padding: 0 20px 30px 20px;
+    }
+    .hero{
+        height: 550px;
+    }
+
+    /* section three */
+
+    .get-start{
+        display: block;
+    }
+
+    .left-get{
+        width: 90%;
+        padding-left: 30px;
+        padding-right: 30px;
+        font-size: 0.9em;
+        margin-bottom: 60px;
+    }
+    .right-get img{
+        width: 400px;
+    }
+
+    .since{
+        position: absolute;
+        bottom: 20px;
+        left: 20%;
+    }
+
+    /* section four */
+    .services{
+        display: grid;
+        grid-template-columns: 290px;
+        row-gap: 40px;
+    }
+    
+
+}
+
+
+
+
+/* big smart phones */
+@media (min-width: 391px) and (max-width: 430px){
+    
+}
+
+/* table */
+@media (min-width: 431px) and (max-width: 900px){
+
+}

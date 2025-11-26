@@ -1,0 +1,42 @@
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    width: 400px;
+    height: 200px;
+    background-color: blue;
+    animation-name: anim;
+    animation-duration: 4s;
+    /* animation-delay: 3s; */
+    animation-timing-function: ease-in;
+    /* animation-iteration-count: infinite; */
+    animation-fill-mode: forwards;
+    animation-direction: reverse;
+}
+
+@keyframes anim{
+    from{
+        /* transform: translatex(-400px); */
+        transform: rotate(360deg) scale(1);
+        border-radius: 90px;
+        background-color: orangered;
+    }
+    to{
+       /* transform: translateX(0);  */
+        transform: rotate(0) scale(1);
+        border-radius: 0;
+        background-color: blue;
+
+    }
+}
+
+
+/* before & after */
+
+/* html media */
+/* you */
+
